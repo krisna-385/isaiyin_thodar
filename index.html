@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>இசையின் தொடர்</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="main-title">இசையின் தொடர்</h1>
+                <p class="subtitle">தமிழ் கிருதி கவிதைகளின் தொகுப்பு</p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <button class="nav-btn active" data-section="home">🏠 முகப்பு</button>
+            <button class="nav-btn" data-section="section1">📜 முதொளி பெருமைகள்</button>
+            <button class="nav-btn" data-section="section2">🌿 தெற்பாலின் ஐந்திணை</button>
+            <button class="nav-btn" data-section="about">ℹ️ பற்றி</button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="content">
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <div class="welcome-box">
+                    <h2>இசையின் தொடர்க்கு வரவேற்கிறோம்</h2>
+                    <p>இந்த பயன்பாடு தமிழ் இசையின் நிகழ்ச்சிகளை நினைவூட்டுகிறது. இரண்டு முதன்மை பிரிவுகளில் தொகுக்கப்பட்ட கிருதி கவிதைகளை வாசிக்கவும்.</p>
+                    <div class="section-links">
+                        <button class="section-link" onclick="switchSection('section1')">➤ முதொளி பெருமைகள்</button>
+                        <button class="section-link" onclick="switchSection('section2')">➤ தெற்பாலின் ஐந்திணை</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 1: முதொளி பெருமைகள் -->
+            <section id="section1" class="section">
+                <h2 class="section-title">முதொளி பெருமைகள்</h2>
+                <p class="section-subtitle">முதல் ஒலியின் மகிமை</p>
+
+                <div class="subsections">
+                    <!-- 1. கிருதி -->
+                    <div class="subsection">
+                        <h3>🎵 முதலாவது கிருதி</h3>
+                        <p class="poem-text">
+                            ஒரு வேழ் கிருதி வெளியிடு<br>
+                            வெளியிடு-௧
+                        </p>
+                    </div>
+
+                    <!-- 2. தொற்றம் -->
+                    <div class="subsection">
+                        <h3>🌊 தொற்றம்</h3>
+                        <p class="poem-text">
+                            முத் ஓசை எழுந்தது<br>
+                            பூவின் உச்சியிற்<br>
+                            வானின் நெடுந்தொனி<br>
+                            மண்ணின் உயிர்<br>
+                            ஆழத் தொனித்ததே.
+                        </p>
+                    </div>
+
+                    <!-- 3. நிலை -->
+                    <div class="subsection">
+                        <h3>⚖️ நிலை</h3>
+                        <p class="poem-text">
+                            மானிடர் தோன்றிய நாள்<br>
+                            முத்தின் ஒளியாய் நிலைத்தது<br>
+                            மறைந்து மாய்ந்திட வந்த<br>
+                            வாய்மொழிகளின் ஆழியில்<br>
+                            முழங்கிடும் மெய்யொலி<br>
+                            முதற்சோதி என்றே நிலைத்ததே.
+                        </p>
+                    </div>
+
+                    <!-- 4. அருள் -->
+                    <div class="subsection">
+                        <h3>✨ அருள்</h3>
+                        <p class="poem-text">
+                            நீரினில் தீ என<br>
+                            நின்றது அதன் சொல்<br>
+                            நிலமகள் நெஞ்சினில்<br>
+                            நெடுமலர் மாலை போற் கொண்டே<br>
+                            மூவேந்தர் ��ெப்பும்<br>
+                            முனிவரின் கீதமும்<br>
+                            மூழ்கிடா மெய்யொலி<br>
+                            முதற்பேரருளாய்த் தோன்றினே.
+                        </p>
+                    </div>
+
+                    <!-- 5. நாதம் -->
+                    <div class="subsection">
+                        <h3>🔊 நாதம்</h3>
+                        <p class="poem-text">
+                            அகமும் புறமும்<br>
+                            ஆட்சி செய்ததோர் நாதம்<br>
+                            அறமும் பொருளும்<br>
+                            அதன் மெய்ப்பொருள் சேர்ந்தது<br>
+                            கடலும் மலைவும்<br>
+                            கைகொண்டு பாடின<br>
+                            காலம் கடந்தும்<br>
+                            காத்திடும் நிலைமொழி.
+                        </p>
+                    </div>
+
+                    <!-- 6. ஓசை -->
+                    <div class="subsection">
+                        <h3>🎶 ஓசை</h3>
+                        <p class="poem-text">
+                            மொழிகள் எழுந்தும்<br>
+                            மடிந்தும் சென்றன<br>
+                            மட்டும் நீ நிற்பதோர்<br>
+                            மெய்ந்நாட்டின் ஓசை<br>
+                            உலகம் உண்டான போதும்<br>
+                            உன்னுடனே பிறந்தது<br>
+                            மனிதம் முடியும் போதும்<br>
+                            உன்னுடனே மறைந்திடும்.
+                        </p>
+                    </div>
+
+                    <!-- 7. உரை -->
+                    <div class="subsection">
+                        <h3>💬 உரை</h3>
+                        <p class="poem-text">
+                            தாயின் உரை போல்<br>
+                            தாவுறு இன்பமாய்<br>
+                            தந்தையின் சொல் போல்<br>
+                            தாங்கும் திடமதாய்<br>
+                            இறையோன் ஒலி போல்<br>
+                            இயம்பும் அருளாய்<br>
+                            இயற்கையின் நெஞ்சினில்<br>
+                            எஞ்ஞான்றும் ஒலிக்கின்றே.
+                        </p>
+                    </div>
+
+                    <!-- 8. அறிவு -->
+                    <div class="subsection">
+                        <h3>🧠 அறிவு</h3>
+                        <p class="poem-text">
+                            மழையென பொழியும்<br>
+                            அறிவின் நற்கனியாக<br>
+                            மனமென மலரும்<br>
+                            சிந்தையின் போதாக<br>
+                            வானென பரந்த<br>
+                            வாக்கின் மெய்ப்பொருளாய்<br>
+                            வாழும் வரை வாழ்ந்திடும்<br>
+                            முதனற்சீரின் நாதமே.
+                        </p>
+                    </div>
+
+                    <!-- 9. மூலம் -->
+                    <div class="subsection">
+                        <h3>🌳 மூலம்</h3>
+                        <p class="poem-text">
+                            மறைவினும் மேலே<br>
+                            மறையாத மூலமாய்<br>
+                            விண்ணினும் கீழே<br>
+                            விழியாத ஒளியாய்<br>
+                            மரபினும் ஆழ்ந்த<br>
+                            மாயப் பிண்டமாய்<br>
+                            மானிடர் மூச்சினில்<br>
+                            மிளிரும் உயிர்மொழியே.
+                        </p>
+                    </div>
+
+                    <!-- 10. மங்கலம் -->
+                    <div class="subsection">
+                        <h3>🙏 மங்கலம்</h3>
+                        <p class="poem-text">
+                            முதல் ஒலி தொடங்கிய போதும்<br>
+                            மவுனம் முடிந்ததடி<br>
+                            அந்த ஒலி நிற்கும் நாள்<br>
+                            உயிரும் நிற்குமே.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: தெற்பாலின் ஐந்திணை -->
+            <section id="section2" class="section">
+                <h2 class="section-title">தெற்பாலின் ஐந்திணை</h2>
+                <p class="section-subtitle">இரண்டாவது கிருத்தி கவிதை</p>
+
+                <div class="subsections">
+                    <!-- 1. குறிஞ்சி -->
+                    <div class="subsection">
+                        <h3>⛰️ குறிஞ்சி</h3>
+                        <p class="poem-text">
+                            மழக்யா மழக்யா<br>
+                            மென்மமணியே என் உள்ளத்தில் நின்றாய்.<br>
+                            மழக்யா, இனிப்புமணியே,<br>
+                            உன் நிழல் எட்டிய இடமெல்லாம்<br>
+                            இன்பூம் காற்று பரவியது.
+                        </p>
+                    </div>
+
+                    <!-- 2. முல்லை -->
+                    <div class="subsection">
+                        <h3>🌸 முல்லை</h3>
+                        <p class="poem-text">
+                            தெர்பூ மலரின் நிழலில்<br>
+                            புல்லொலி மெல்லிய தாளமாய் ஒலித்தது.<br>
+                            அரும்பு மணம் காற்றில் ஏற<br>
+                            உன் மேன்மை இணைந்த நேரம்<br>
+                            என் சொல் கூட மென்மையாயிற்று.
+                        </p>
+                    </div>
+
+                    <!-- 3. மருதம் -->
+                    <div class="subsection">
+                        <h3>🌾 மருதம்</h3>
+                        <p class="poem-text">
+                            ஓடை பாயும் ஓசை<br>
+                            தாழை வாசத்துடன் கலந்து வந்தது.<br>
+                            அழகிமண் பாதை ஈரத்தோடு பிரகாசித்தபோது<br>
+                            இனிப்புமணியா நீ நடந்த நடை<br>
+                            என் மனத்திலும் பாதை பதித்தது.
+                        </p>
+                    </div>
+
+                    <!-- 4. நெய்தல் -->
+                    <div class="subsection">
+                        <h3>🌊 நெய்தல்</h3>
+                        <p class="poem-text">
+                            அலைஅடி நுரை மலராக விரிந்தது.<br>
+                            கடலொலி காற்றின் நுனியில் அதிர்ந்தது.<br>
+                            அந்த திசையில் நீ வந்து நின்ற கணம்<br>
+                            மழக்யா, என் மனநிலை உருகியது
+                        </p>
+                    </div>
+
+                    <!-- 5. மழை / மழைழி -->
+                    <div class="subsection">
+                        <h3>☔ மழை / மழைழி</h3>
+                        <p class="poem-text">
+                            பசுங்கல் இல்லா வெறும்பு நிலம்<br>
+                            காற்றின் கடின ரணத்தால் பதற்றமாயிருந்தது.<br>
+                            அந்த உலர்ந்த மண்ணின் மீது<br>
+                            உன் நிளம்பொருள் பார்வை பட்டபோது<br>
+                            வறட்சிக்குள் கூட உயிர் எழுந்தது.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section">
+                <div class="about-box">
+                    <h2>பற்றி</h2>
+                    <div class="about-content">
+                        <h3>இசையின் தொடர்</h3>
+                        <p>இந்த இந்திரிய பயன்பாடு தமிழ் இசை மரபின் மகிமையை வெளிப்படுத்துவதற்கு உருவாக்கப்பட்டுள்ளது.</p>
+                        
+                        <h4>பிரிவுகள்:</h4>
+                        <ul>
+                            <li><strong>முதொளி பெருமைகள்:</strong> முதல் ஒலியின் கருத்துக்கள் மற்றும் அவற்றின் தாத்பர்யம்</li>
+                            <li><strong>தெற்பாலின் ஐந்திணை:</strong> தமிழ் ஐயோ வகைப்பாட்டில் ஐந்திரம் வகைப்பாடுகள்</li>
+                        </ul>
+
+                        <h4>நோக்கம்:</h4>
+                        <p>இந்த பயன்பாடு தமிழ் সাহித்திய மற்றும் இசை ஐதிஹ்ய மரபைப் பாதுகாக்க மற்றும் பகிர்ந்து கொள்வதை நோக்கமாக கொண்டுள்ளது.</p>
+
+                        <h4>தொழில்நுட்பம்:</h4>
+                        <p>HTML, CSS, மற்றும் JavaScript மூலம் உருவாக்கப்பட்ட ஒரு நவீன ওয়েப் பயன்பாடு</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2026 இசையின் தொடர் | தமிழ் கிருதி கவிதைகளின் ஆளமாய்</p>
+            <p class="footer-small">ஆசிரியர் | Portfolio App</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
